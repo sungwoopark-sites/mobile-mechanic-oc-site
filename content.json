@@ -1,0 +1,33 @@
+{
+  "business_name": "Mobile Mechanic Orange County",
+  "tagline": "Car Repair at Your Door",
+  "phone": "(714) 485-0701",
+  "email": null,
+  "address": null,
+  "city": "Orange County, CA",
+  "about": "Mobile Mechanic Orange County is here to get you back on the road fast! The fact that we are mobile means that we can save you money by keeping our overhead low, also you get to avoid towing charges, and you don't have to wait in the mechanic's waiting room! Our primary goal whenever we do any mobile auto repair is complete customer satisfaction. We want to make sure that your car, truck, or van keeps running like the day you bought it or better. We are ASE certified mechanics to give you the confidence that we have the training, knowledge, and tools to do many types of on site mobile auto repairs.",
+  "services": [
+    "Oil and oil filter",
+    "Air filter",
+    "A/C repairs",
+    "Fuel Injection or Fuel Filter",
+    "Preventative maintenance",
+    "Cooling Systems and Radiator repair"
+  ],
+  "payment": "Cash, Visa, Mastercard, Discover, or American Express",
+  "certifications": ["ASE Certified Mechanics"],
+  "service_area": "Aliso Viejo, Anaheim, Brea, Buena Park, Costa Mesa, Cypress, Dana Point, Fountain Valley, Fullerton, Garden Grove, Huntington Beach, Irvine, La Habra, La Palma, Laguna Beach, Laguna Hills, Laguna Niguel, Laguna Woods, Lake Forest, Los Alamitos, Mission Viejo, Newport Beach, Orange, Placentia, Rancho Santa Margarita, San Clemente, San Juan Capistrano, Santa Ana, Seal Beach, Stanton, Tustin, Villa Park, Westminster, Yorba Linda, and many more cities around California.",
+  "promise": "To fix only what needs to be fixed and to make recommendations of any additional preventative maintenance on anything we see may become a problem shortly. Any repair is always your choice.",
+  "repeat_business_note": "About half of our business comes from repeat business and referrals from happy customers, so our goal is to make you happy and get your car running smoothly.",
+  "testimonials": [],
+  "brand_colors": {
+    "primary": "#c0392b",
+    "secondary": "#2c3e50"
+  },
+  "images_downloaded": [
+    "assets/images/logo.png",
+    "assets/images/favicon.png",
+    "assets/images/call-button.png"
+  ],
+  "scraping_notes": "Site is basic WordPress (2016 era). Homepage text extracted via curl. No testimonials found anywhere on site. No email or physical address on site (mobile service). Erroneous 'Kansas City MO' reference in original site body text - this was a template error not representative of actual service area. Business confirmed to serve Orange County, CA based on phone (714 area code), business name, and service area list."
+}
